@@ -1,5 +1,4 @@
-# VANET NS-3 Trace Parser (`vanet_trace_parser_ns3.py`)
-
+# VANET NS-3 Trace Parser
 Skrip Python 3 untuk mengekstrak metrik QoS, Non-QoS (Routing Overhead), validasi multi-hop (`T_direct`), dan Progressive Mean dari file ASCII trace (`.tr`) hasil simulasi NS-3.48 dan SUMO 1.27.1 pada jaringan VANET (IEEE 802.11p).
 
 Parser ini cuma pakai library bawaan Python 3 (tanpa `pandas` atau package eksternal lain) dan membaca file secara streaming baris per baris. Tujuannya supaya file `.tr` yang ukurannya besar tetap aman 
